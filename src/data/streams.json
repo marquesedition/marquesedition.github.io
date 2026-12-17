@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:44:30.519389+00:00",
+  "generated_at": "2026-12-17T12:54:55.242132+00:00",
   "source_profile": "@marquesedition",
   "source_url": "https://www.youtube.com/@marquesedition/videos",
   "profile": {
@@ -12,6 +12,21 @@
     "videos": 0
   },
   "streams": [
+    {
+      "video_id": "OGXKEnAp-vw",
+      "url": "https://www.youtube.com/watch?v=OGXKEnAp-vw",
+      "embed_url": "https://www.youtube-nocookie.com/embed/OGXKEnAp-vw",
+      "title": "LOOP VIDEO MARQUES EDITION #1",
+      "summary": "Stream de Marques Edition en YouTube.",
+      "published_text": "3h ago",
+      "view_count_text": "1",
+      "duration": "1:00",
+      "label": "Stream",
+      "status": "Stream",
+      "thumbnail_url": "https://i.ytimg.com/vi/OGXKEnAp-vw/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4dgALwEIoCDAgAEAEYfyATKFEwDw==&rs=AOn4CLCz0OAU3xmecth76fbu5pycm1cREg",
+      "embeddable": false,
+      "embed_error": "Este stream no se puede reproducir embebido."
+    },
     {
       "video_id": "YdxE1kjPeWo",
       "url": "https://www.youtube.com/watch?v=YdxE1kjPeWo",
